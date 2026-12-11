@@ -19,10 +19,12 @@
 改 `plugin.json` 里 `theme` 下的颜色和圆角、密度等字段，每个键的含义见 [主题参考](https://iris-plugins.github.io/iris-website/reference/theme/)，完整示例可以参考 [Slate](https://github.com/iris-plugins/iris-plugin-slate)。
 
 ```bash
-python3 pack.py       # 打包到 dist/<id>-v<version>.irisplugin 和 dist/SHA256SUMS
+python3 pack.py       # 打包到 dist/<id>-v<version>.irisplugin 和 dist/SHA256SUMS，同时解包到 dist/dev/
 ```
 
-只需要 Python 3.9 及以上（macOS 自带的就行）。在 Iris 的「设置 → 插件 → 发现 → 手动安装 → 本地安装包…」选 `dist/` 里的文件即可预览；改完重新打包、再装一次。需要 Iris v0.0.29 或更新版本。
+只需要 Python 3.9 及以上（macOS 自带的就行）。在 Iris 的「设置 → 插件 → 发现 → 手动安装 → 本地安装包…」选 `dist/` 里的文件即可预览；需要 Iris v0.0.29 或更新版本。
+
+调颜色时更快的办法（Iris v0.0.30 起）：在「设置 → 插件 → 发现」打开 **开发者模式**，点「开发目录…」选 `dist/dev/`，之后每次 `python3 pack.py` 再到插件详情页点「热重载」。
 
 ## 发版
 
@@ -50,7 +52,7 @@ python3 pack.py       # 打包到 dist/<id>-v<version>.irisplugin 和 dist/SHA25
 A starting point for an [Iris](https://github.com/Alpenl/iris) theme. Themes are declarative: one `plugin.json`, no code. Click **Use this template** to create a repository in your own account.
 
 1. **Rename**: `id`, `name`, `description`, `author` and `theme.name` in `plugin.json` (use `<you>.<name>`, never `iris.*`), and the copyright line in `LICENSE-MIT`. The release workflow refuses to publish while the id is still `yourname.*`.
-2. **Edit** the colours and other keys under `theme` (see the [theme reference](https://iris-plugins.github.io/iris-website/en/reference/theme/) and [Slate](https://github.com/iris-plugins/iris-plugin-slate)), run `python3 pack.py` (Python 3.9+), and install `dist/*.irisplugin` via *Settings → Plugins → Discover → Manual install → Local package…* (Iris v0.0.29+).
+2. **Edit** the colours and other keys under `theme` (see the [theme reference](https://iris-plugins.github.io/iris-website/en/reference/theme/) and [Slate](https://github.com/iris-plugins/iris-plugin-slate)), run `python3 pack.py` (Python 3.9+), and install `dist/*.irisplugin` via *Settings → Plugins → Discover → Manual install → Local package…* (Iris v0.0.29+). With Iris v0.0.30+ you can instead turn on *Developer Mode* there, pick `dist/dev/` with *Dev Folder…*, and press *Hot Reload* after each `python3 pack.py`.
 3. **Release**: bump `version`, push a `v<version>` tag; the workflow packs and uploads the release. Users install with `you/repo` and get updates automatically.
 4. **Community directory**: open a PR against `registry.json` in [iris-plugins/.github](https://github.com/iris-plugins/.github) (`kind: "theme"`, `permissions_hint: ["ui_theme"]`).
 
