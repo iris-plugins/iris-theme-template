@@ -1,0 +1,29 @@
+{
+  "id": "yourname.mytheme",
+  "name": "My Theme",
+  "version": "0.1.0",
+  "api_version": "0.0.1",
+  "protocol": 2,
+  "abi": 2,
+  "author": "",
+  "description": "一个从 iris-theme-template 起步的深色主题。",
+  "entry": null,
+  "permissions": [
+    "ui_theme"
+  ],
+  "theme": {
+    "name": "My Theme",
+    "mode": "dark",
+    "window_bg": "#15171C",
+    "panel": "#1E222B",
+    "accent": "#5AA9FF",
+    "danger": "#F87171",
+    "text": "#EEF2F8",
+    "dock_bg": "#1B1F27EB",
+    "timeline_fill": "#5AA9FF",
+    "timeline_ab": "#EEF2F8",
+    "corner_radius": 10.0,
+    "density": "comfortable",
+    "preferred_chrome_style": "floating"
+  }
+}
