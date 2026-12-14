@@ -2,7 +2,7 @@
   "id": "yourname.mytheme",
   "name": "My Theme",
   "version": "0.1.0",
-  "api_version": "0.0.1",
+  "api_version": "0.0.2",
   "protocol": 2,
   "abi": 2,
   "author": "",
@@ -22,8 +22,6 @@
     "dock_bg": "#1B1F27EB",
     "timeline_fill": "#5AA9FF",
     "timeline_ab": "#EEF2F8",
-    "corner_radius": 10.0,
-    "density": "comfortable",
-    "preferred_chrome_style": "floating"
+    "corner_radius": 10.0
   }
 }
